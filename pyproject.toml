@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "split-normalizer-attention"
+version = "0.1.0"
+description = "Tiled float64 attention with split normalizers and checked gradients"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["numpy==2.2.6"]
+
+[project.optional-dependencies]
+demo = ["matplotlib==3.11.2"]
+test = ["pytest==8.4.2"]
+
+[project.scripts]
+attention-audit = "split_attention.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
