@@ -229,6 +229,8 @@ scalar Decimal outputs, finite differences, key permutation with positions,
 common-key translation, gradient conservation, all-masked rows, causality at
 position equality, snapshot isolation, storage counts, and invalid inputs.
 GitHub Actions installs the package, runs the suite, and executes the full demo.
+The workflow runs on pushes and pull requests and can also be rerun manually
+from the repository's Actions tab.
 
 Method sources:
 
